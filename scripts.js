@@ -6,10 +6,6 @@ function getComputerChoice() {
   return choices[randomIndex];
 }
 
-console.log(getComputerChoice());
-// Expected output: "rock", "paper" or "scissors"
-
-
 function getHumanChoice() {
     let choice = prompt("Enter your choice (rock, paper, or scissors):");
     choice = choice.toLowerCase();
@@ -17,8 +13,6 @@ function getHumanChoice() {
         return choice;
     } 
 }
-
-console.log(getHumanChoice());
 
 
 let humanScore = 0;
@@ -53,3 +47,14 @@ function playGame(playRound) {
         console.log(`Scores - You: ${humanScore}, Computer: ${computerScore}`);
     }
 }
+
+console.log("Starting the game...");
+playGame(playRound);
+
+if (humanScore > computerScore) {
+    console.log("Congratulations! You won the game!");
+} else if (humanScore < computerScore) {
+    console.log("Sorry! The computer won the game.");
+} else {
+    console.log("It's a tie game!");
+}  
